@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fotografía</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  width: 100%; height: 100%;
+  background: #080808;
+  overflow: hidden;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  height: 100%;
+  padding: 0 24px;
+}
+
+.photo {
+  flex: 1;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 2px;
+  transition: flex 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+              height 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.photo:hover {
+  flex: 5;
+  height: 420px;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+  transition: transform 0.5s ease;
+}
+
+.photo:hover img {
+  transform: scale(1.02);
+}
+
+/* Número sutil */
+.photo .num {
+  position: absolute;
+  bottom: 8px;
+  left: 10px;
+  color: rgba(255,255,255,0);
+  font-size: 8px;
+  letter-spacing: 2px;
+  transition: color 0.3s;
+  z-index: 2;
+}
+
+.photo:hover .num {
+  color: rgba(255,255,255,0.3);
+}
+</style>
+</head>
+<body>
+
+<div class="row">
+  <div class="photo">
+    <img src="https://res.cloudinary.com/dwuu9szha/image/upload/v1777407450/DSC06118_tmsovl.jpg" alt="">
+    <span class="num">01</span>
+  </div>
+  <div class="photo">
+    <img src="https://res.cloudinary.com/dwuu9szha/image/upload/v1777408208/Gemini_Generated_Image_1qocnb1qocnb1qoc_2_ymqqza.jpg" alt="">
+    <span class="num">02</span>
+  </div>
+  <div class="photo">
+    <img src="https://res.cloudinary.com/dwuu9szha/image/upload/v1777407466/DSC06180_nkuehb.jpg" alt="">
+    <span class="num">03</span>
+  </div>
+  <div class="photo">
+    <img src="https://res.cloudinary.com/dwuu9szha/image/upload/v1777408208/Gemini_Generated_Image_1qocnb1qocnb1qoc_e9wiye.jpg" alt="">
+    <span class="num">04</span>
+  </div>
+  <div class="photo">
+    <img src="https://res.cloudinary.com/dwuu9szha/image/upload/v1777407478/DSC06141_sequqk.jpg" alt="">
+    <span class="num">05</span>
+  </div>
+  <div class="photo">
+    <img src="https://res.cloudinary.com/dwuu9szha/image/upload/v1777408208/Gemini_Generated_Image_av41b5av41b5av41_3_w7t7wx.jpg" alt="">
+    <span class="num">06</span>
+  </div>
+  <div class="photo">
+    <img src="https://res.cloudinary.com/dwuu9szha/image/upload/v1777407641/P1599383_gfiplf.jpg" alt="">
+    <span class="num">07</span>
+  </div>
+  <div class="photo">
+    <img src="https://res.cloudinary.com/dwuu9szha/image/upload/v1777408208/Gemini_Generated_Image_av41b5av41b5av41_roebqm.jpg" alt="">
+    <span class="num">08</span>
+  </div>
+  <div class="photo">
+    <img src="https://res.cloudinary.com/dwuu9szha/image/upload/v1777407761/P1599669-2_mvjenl.jpg" alt="">
+    <span class="num">09</span>
+  </div>
+  <div class="photo">
+    <img src="https://res.cloudinary.com/dwuu9szha/image/upload/v1777407830/P1599378-2_ewmhbe.jpg" alt="">
+    <span class="num">10</span>
+  </div>
+</div>
+
+</body>
+</html>
